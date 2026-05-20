@@ -30,7 +30,8 @@ sales_data = [
     (1, "Laptop", 70000),
     (2, "Phone", 35000),
     (3, "Tablet", 20000),
-    (4, "Monitor", 15000)
+    (4, "Monitor", 15000),
+    (5, "Keyboard", 5000)
 ]
 
 
