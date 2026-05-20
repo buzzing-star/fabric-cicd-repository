@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "MULTI_FILES_INGESTION"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8fa5ba2c-7d08-9fcb-4e2f-120bf96e57f2"
+  }
+}

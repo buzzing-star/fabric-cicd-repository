@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "tavantLH"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "450dd062-9f77-8c66-493d-c828a3473a64"
+  }
+}

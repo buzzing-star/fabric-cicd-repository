@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "retail_pipeline_v1"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1f35705e-3af3-ba58-4018-35757e179b67"
+  }
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "name": "santhosh-tavant-batch2",
+    "path": "/Files",
+    "target": {
+      "type": "AmazonS3",
+      "amazonS3": {
+        "connectionId": "90371844-7abf-41cc-9a56-81cdb6862f77",
+        "location": "s3://santhosh-tavant-batch2",
+        "subpath": "/"
+      }
+    }
+  },
+  {
+    "name": "Raw",
+    "path": "/Files/sample",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/Raw",
+        "itemId": "b3e15a5b-157b-9b5e-46cd-78c609af371c",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "hidden",
+    "path": "/Files",
+    "target": {
+      "type": "AmazonS3",
+      "amazonS3": {
+        "connectionId": "90371844-7abf-41cc-9a56-81cdb6862f77",
+        "location": "s3://santhosh-tavant-batch2",
+        "subpath": "/hidden"
+      }
+    }
+  },
+  {
+    "name": "data_adls",
+    "path": "/Files",
+    "target": {
+      "type": "AzureBlobStorage",
+      "azureBlobStorage": {
+        "connectionId": "1945058d-e177-479c-b0a2-bf56c4f4d23c",
+        "location": "https://santhoshadls.blob.core.windows.net",
+        "subpath": "/data"
+      }
+    }
+  },
+  {
+    "name": "data",
+    "path": "/Files",
+    "target": {
+      "type": "AmazonS3",
+      "amazonS3": {
+        "connectionId": "90371844-7abf-41cc-9a56-81cdb6862f77",
+        "location": "s3://santhosh-tavant-batch2",
+        "subpath": "/data"
+      }
+    }
+  }
+]

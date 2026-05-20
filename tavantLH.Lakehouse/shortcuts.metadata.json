@@ -1,0 +1,27 @@
+[
+  {
+    "name": "sample_datasets",
+    "path": "/Files",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/sample_datasets",
+        "itemId": "48f293fd-9e46-bcce-42c3-0f37bb5789ef",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "data",
+    "path": "/Files",
+    "target": {
+      "type": "AmazonS3",
+      "amazonS3": {
+        "connectionId": "8a830f9f-5055-40c6-864d-1a04799ce117",
+        "location": "s3://shiraz-demo-s3",
+        "subpath": "/data"
+      }
+    }
+  }
+]

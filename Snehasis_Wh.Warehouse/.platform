@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "Snehasis_Wh"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0e70966d-82d2-8715-4555-c0199270f6b7"
+  }
+}

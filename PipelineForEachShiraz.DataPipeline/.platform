@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "PipelineForEachShiraz"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f61190e2-6582-839e-4fcb-727306293a41"
+  }
+}
